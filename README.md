@@ -1,4 +1,6 @@
-# Graph-Based Financial Fraud Detection
+# GraphSentinel
+
+**Graph-Based Financial Fraud Detection**
 
 An end-to-end financial fraud detection system combining **transaction-level machine learning, graph-based account analysis, rule-based fraud detection, and GraphSAGE-based graph learning**, exposed through a FastAPI backend and React dashboard.
 
@@ -10,7 +12,7 @@ The project explores how financial transactions can be analyzed not only as indi
 
 Financial fraud is often difficult to identify from individual transactions alone. Suspicious activity can emerge from relationships between accounts, repeated transfers, unusual transaction patterns, and groups of interconnected accounts.
 
-This project approaches the problem from three complementary perspectives:
+GraphSentinel approaches the problem from three complementary perspectives:
 
 1. **Transaction-level machine learning** for classifying individual transactions.
 2. **Graph-based analysis** for identifying suspicious account relationships and network patterns.
@@ -196,7 +198,7 @@ The graph is implemented using NetworkX.
 
 ## Graph Analysis
 
-The project uses graph structure to generate additional evidence about potentially suspicious accounts.
+GraphSentinel uses graph structure to generate additional evidence about potentially suspicious accounts.
 
 ### Degree Analysis
 
@@ -331,7 +333,7 @@ The backend is implemented using **FastAPI**.
 ### Available Endpoints
 
 | Endpoint                   | Purpose                               |
-| -------------------------- | ------------------------------------- |
+| --------------------------- | -------------------------------------- |
 | `GET /`                    | Project and model summary             |
 | `GET /health`              | Backend and artifact health           |
 | `GET /metrics`             | Stored model evaluation metrics       |
@@ -429,7 +431,7 @@ Provides a frontend workflow for reviewing suspicious transactions.
 # Project Structure
 
 ```text
-graph-based-fraud-detection/
+GraphSentinel/
 │
 ├── backend/
 │   ├── app.py
@@ -514,8 +516,8 @@ Python dependencies include:
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/HirdeshPal888527/graph-sage-fraud-detection.git
-cd graph-sage-fraud-detection
+git clone https://github.com/HirdeshPal888527/GraphSentinel.git
+cd GraphSentinel
 ```
 
 ## 2. Create a Virtual Environment
@@ -819,4 +821,4 @@ The predictions, risk scores, and model metrics presented by this project should
 
 GitHub: [HirdeshPal888527](https://github.com/HirdeshPal888527)
 
-Repository: [graph-based-fraud-detection](https://github.com/HirdeshPal888527/graph-sage-fraud-detection)
+Repository: [GraphSentinel](https://github.com/HirdeshPal888527/GraphSentinel)
