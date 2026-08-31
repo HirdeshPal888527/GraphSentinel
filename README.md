@@ -815,10 +815,4 @@ The predictions, risk scores, and model metrics presented by this project should
 
 ---
 
-# Author
-
-**Hirdesh Pal**
-
-GitHub: [HirdeshPal888527](https://github.com/HirdeshPal888527)
-
-Repository: [GraphSentinel](https://github.com/HirdeshPal888527/GraphSentinel)
+ 
